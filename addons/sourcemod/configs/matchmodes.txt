@@ -4,7 +4,7 @@
 	{
 		"flowmod"
 		{
-			"name" "FlowMod 2.7.2c"
+			"name" "FlowMod 2.7.3"
 		}
 		"fm3v3"
 		{
