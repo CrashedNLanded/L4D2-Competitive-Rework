@@ -375,7 +375,7 @@
 			"Early spawns"
 			{
 				"min"		"0"
-				"max"		"38"
+				"max"		"40"
 			}
 		}
 	}
@@ -391,8 +391,8 @@
 		{
 			"CEDA trailer"
 			{
-				"min"		"49"
-				"max"		"54"
+				"min"		"48"
+				"max"		"55"
 			}
 		}
 	}
@@ -1193,15 +1193,10 @@
 		"end_dist"			"229.138062"
 		"tank_ban_flow"
 		{
-			"Prevent early tank until survivors get up"
+			"1"
 			{
 				"min"		"0"
-				"max"		"47"
-			}
-			"Inside the area where you start going down the stairs at the end"
-			{
-				"min"		"72"
-				"max"		"100"
+				"max"		"40"
 			}
 		}
 	}
@@ -3192,77 +3187,6 @@
 		"ItemLimits"
 		{
 			"pain_pills"    "5"
-		}
-	}
-
-//=======================================================================
-//=============== Precinct 84 第84辖区
-	"p84m1_apartment"
-        {
-                "tank_ban_flow"
-                {
-                        "Just right before guns"
-                        {
-                                "min"           "0"
-                                "max"           "26"
-                        }
-                        "Entire apartments building"
-                        {
-                                "min"           "29"
-                                "max"           "40"
-                        }
-			"Underground area and ladder"
-			{	"min"		"48"
-				"max"		"72"
-			}
-			"Past the propane truck"
-			{
-				"min"		"84"
-				"max"		"100"
-			}
-                }
-	}
-	"p84m2_eltrain"
-	{
-		"tank_ban_flow"
-		{
-			"The train area all the way to the outside area at the bottom"
-			{
-				"min"		"27"
-				"max"		"73"
-			}
-			"The sewer area"
-			{
-				"min"		"81"
-				"max"		"100"
-			}
-		}
-		
-	}
-	"p84m3_tunnel"
-	{
-		"tank_ban_flow"
-		{
-			"Fixes a stuck tank spawn"
-			{
-				"min"		"60"
-				"max"		"76"
-			}
-		}
-	}
-	"p84m4_station"
-	{
-		"tank_ban_flow"
-		{
-			"Prevent saferoom tank"
-			{
-				"min"        "0"
-				"max"        "68"
-			}
-		}
-		"ItemLimits"
-		{
-			"pain_pills"    "-1"
 		}
 	}
 
