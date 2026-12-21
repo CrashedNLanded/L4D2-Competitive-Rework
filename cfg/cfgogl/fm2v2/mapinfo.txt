@@ -1080,6 +1080,11 @@
 				"min"		"34"
 				"max"		"63"
 			}
+			"may spawn in water"
+			{
+				"min"		"70"
+				"max"		"72"
+			}
 			"Late spawns"
 			{
 				"min"		"78"
@@ -1188,10 +1193,15 @@
 		"end_dist"			"229.138062"
 		"tank_ban_flow"
 		{
-			"1"
+			"Prevent early tank until survivors get up"
 			{
 				"min"		"0"
-				"max"		"40"
+				"max"		"47"
+			}
+			"Inside the area where you start going down the stairs at the end"
+			{
+				"min"		"72"
+				"max"		"100"
 			}
 		}
 	}
@@ -1373,6 +1383,11 @@
 			{
 				"min"		"0"
 				"max"		"45"
+			}
+			"Block point of no return tank"
+			{
+				"min"       "75"
+				"max"       "100"
 			}
 		}
 	}
@@ -1678,6 +1693,10 @@
 		"start_extra_dist"	"203.035721"
 		"end_point"			"696.980591 8058.962891 0.031250"
 		"end_dist"			"164.379135"
+		"ItemLimits"
+		{
+			"pain_pills"	"3"
+		}
 		"tank_ban_flow"
 		{
 			"1"
@@ -1703,6 +1722,10 @@
 		"start_extra_dist"	"123.117989"
 		"end_point"			"-697.423767 -182.836334 214.806290"
 		"end_dist"			"1754.263794"
+		"ItemLimits"
+		{
+			"pain_pills"	"4"
+		}
 	}
 	
 //=======================================================================
@@ -2968,15 +2991,18 @@
 //=============== Outline 跨越边境
 	"outline_m4"
 	{
+	//	"max_distance"		"800"
+	//	900 now, consider reduce score because its too long stages? not sure how to do
+	//	现版本自带是900分，考虑降低路程分？不确定如何做
 		"ItemLimits"
 		{
-			"pain_pills"	"4"
+			"pain_pills"	"6"
 		}
 	}
 	
 //=======================================================================
 //=============== Dead Center Rebirth 死亡中心-重生
- "dcr_m1_hotel"
+	"dcr_m1_hotel"
 	{
 		"start_point"		"427.606232 5739.467773 2926.982178"
 		"end_point"			"2045.685913 4429.264160 1246.031250"
@@ -3031,7 +3057,7 @@
 		"start_extra_dist"	"150.000000"
 		"end_dist"			"150.000000"
 	}
-	
+
 //=======================================================================
 //=============== Dead Center 2025 死中心 2025
 	"dc2025_1"
@@ -3039,6 +3065,14 @@
 		"ItemLimits"
 		{
 			"pain_pills"	"3"
+		}
+		"tank_ban_flow"
+		{
+			"Roof to saferoom"
+			{
+				"min"		"38"
+				"max"		"70"
+			}
 		}
 	}
 	"dc2025_2"
@@ -3056,7 +3090,7 @@
 		{
 			"pain_pills"	"3"
 		}
-	}
+	}	
 	"dc2025_3"
 	{
 		"tank_ban_flow"
@@ -3071,7 +3105,7 @@
 		{
 			"pain_pills"	"3"
 		}
-	}
+	}	
 	"dc2025_4"
 	{
 		"max_distance"		"600"
@@ -3093,6 +3127,277 @@
 		"ItemLimits"
 		{
 			"pain_pills" "6"
+ 		}
+	}
+
+//=======================================================================
+//=============== Snow Town 冰雪小镇
+	"snowtown_m1"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"		"0"
+				"max"		"35"
+			}
+		}
+	}
+	"snowtown_m3"
+	{
+		"tank_ban_flow"
+		{
+			"lane"
+			{
+				"min"        "76"
+				"max"        "81"
+			}
+			"late"
+			{
+				"min"        "84"
+				"max"        "100"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills"    "3"
+		}
+	}
+	"snowtown_m4"
+	{
+		"tank_ban_flow"
+		{
+			"stairs"
+			{
+				"min"        "25"
+				"max"        "30"
+			}
+			"late"
+			{
+				"min"        "67"
+				"max"        "100"
+			}
+		}
+	}
+	"snowtown_m5"
+	{
+		"tank_ban_flow"
+		{
+			"near the event"
+			{
+				"min"        "67"
+				"max"        "100"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills"    "5"
+		}
+	}
+
+//=======================================================================
+//=============== Precinct 84 第84辖区
+	"p84m1_apartment"
+        {
+                "tank_ban_flow"
+                {
+                        "Just right before guns"
+                        {
+                                "min"           "0"
+                                "max"           "26"
+                        }
+                        "Entire apartments building"
+                        {
+                                "min"           "29"
+                                "max"           "40"
+                        }
+			"Underground area and ladder"
+			{	"min"		"48"
+				"max"		"72"
+			}
+			"Past the propane truck"
+			{
+				"min"		"84"
+				"max"		"100"
+			}
+                }
+	}
+	"p84m2_eltrain"
+	{
+		"tank_ban_flow"
+		{
+			"The train area all the way to the outside area at the bottom"
+			{
+				"min"		"27"
+				"max"		"73"
+			}
+			"The sewer area"
+			{
+				"min"		"81"
+				"max"		"100"
+			}
+		}
+		
+	}
+	"p84m3_tunnel"
+	{
+		"tank_ban_flow"
+		{
+			"Fixes a stuck tank spawn"
+			{
+				"min"		"60"
+				"max"		"76"
+			}
+		}
+	}
+	"p84m4_station"
+	{
+		"tank_ban_flow"
+		{
+			"Prevent saferoom tank"
+			{
+				"min"        "0"
+				"max"        "68"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills"    "-1"
+		}
+	}
+
+//=======================================================================
+//=============== Cold Front 冷锋
+	"cf_m2_mall"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"        "0"
+				"max"        "23"
+			}
+		}
+	}
+	"cf_m3_evac"
+	{
+		"tank_ban_flow"
+		{
+			"alarm"
+			{
+				"min"        "54"
+				"max"        "77"
+			}
+		}
+	}
+	"cf_m4_outskirts"
+	{
+		"tank_ban_flow"
+		{
+			"awkward spawn"
+			{
+				"min"        "24"
+				"max"        "44"
+			}
+		}
+	}
+	"cf_m5_highway"
+	{
+		"ItemLimits"
+		{
+			"pain_pills"    "6"
+		}
+	}
+
+//=======================================================================
+//=============== Redemption 2 救赎 2
+	"redemptionii-deadstop"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"        "0"
+				"max"        "34"
+			}
+			"The broken bridge"
+			{
+				"min"        "40"
+				"max"        "68"
+			}
+		}
+	}
+	"redemptionii-plantworks"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"        "0"
+				"max"        "21"
+			}
+			"Meat grinder area"
+			{
+				"min"        "27"
+				"max"        "36"
+			}
+			"Entire alarm area"
+			{
+				"min"        "46"
+				"max"	     "100"
+			}
+		}
+	}
+	"redemptionii-ceda-pt1"
+	{
+		"tank_ban_flow"
+		{
+			"before vent"
+			{
+				"min"        "0"
+				"max"        "33"
+			}
+			"During pipe event and after"
+			{
+				"min"        "51"
+				"max"        "71"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills"    "5"
+		}
+	}
+	"redemptionii-ceda-pt2"
+	{
+		"tank_ban_flow"
+		{
+			"Alarm"
+			{
+				"min"		"0"
+				"max"		"25"
+			}
+			"Awkward spawn"
+			{
+				"min"		"30"
+				"max"		"50"
+			}
+			"Awkward spawn 2"
+			{
+				"min"		"81"
+				"max"		"100"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills" "3"
+ 		}
+	}
+	"roundhouse"
+	{
+		"ItemLimits"
+		{
+			"pain_pills" "-1"
  		}
 	}
 

@@ -3309,6 +3309,98 @@
 		}
 	}
 
+//=======================================================================
+//=============== Redemption 2 救赎 2
+	"redemptionii-deadstop"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"        "0"
+				"max"        "34"
+			}
+			"The broken bridge"
+			{
+				"min"        "40"
+				"max"        "68"
+			}
+		}
+	}
+	"redemptionii-plantworks"
+	{
+		"tank_ban_flow"
+		{
+			"early"
+			{
+				"min"        "0"
+				"max"        "21"
+			}
+			"Meat grinder area"
+			{
+				"min"        "27"
+				"max"        "36"
+			}
+			"Entire alarm area"
+			{
+				"min"        "46"
+				"max"	     "100"
+			}
+		}
+	}
+	"redemptionii-ceda-pt1"
+	{
+		"tank_ban_flow"
+		{
+			"before vent"
+			{
+				"min"        "0"
+				"max"        "33"
+			}
+			"During pipe event and after"
+			{
+				"min"        "51"
+				"max"        "71"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills"    "5"
+		}
+	}
+	"redemptionii-ceda-pt2"
+	{
+		"tank_ban_flow"
+		{
+			"Alarm"
+			{
+				"min"		"0"
+				"max"		"25"
+			}
+			"Awkward spawn"
+			{
+				"min"		"30"
+				"max"		"50"
+			}
+			"Awkward spawn 2"
+			{
+				"min"		"81"
+				"max"		"100"
+			}
+		}
+		"ItemLimits"
+		{
+			"pain_pills" "3"
+ 		}
+	}
+	"roundhouse"
+	{
+		"ItemLimits"
+		{
+			"pain_pills" "-1"
+ 		}
+	}
+
 //-------- ↓↓↓ you can add custom info here ↓↓↓
 
 
