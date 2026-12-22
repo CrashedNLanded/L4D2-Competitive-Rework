@@ -18,5 +18,9 @@
 		{
 			"name" "1v1 FlowMod"
                 }
+		"fmretro"
+		{
+			"name" "FlowRetro 2.8.4a"
+                }
 	}
 }
