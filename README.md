@@ -2,8 +2,8 @@
 
 > **Included Matchmode:**
 
-* **Flowmod 2.8.5 (Based heavily from Zonemod 2.9.1b/2.9.2b)**
-* **FlowRetro 2.8.5**
+* **Flowmod 2.8.5a (Based heavily from Zonemod 2.9.1b/2.9.2b)**
+* **FlowRetro 2.8.5a**
 
 (Framework was originally made by Sirplease and his contributors. If he and any of his contributors have an issue, contact me via my discord "crashlanded101")
 
