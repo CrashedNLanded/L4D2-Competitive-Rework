@@ -22,5 +22,10 @@
 		{
 			"name" "FlowRetro 2.8.5a"
                 }
+		"slkmod"
+		{
+			"name" "SlackMod 1.0.0"
+                }
+
 	}
 }
