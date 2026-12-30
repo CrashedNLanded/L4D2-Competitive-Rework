@@ -4,7 +4,7 @@
 	{
 		"flowmod"
 		{
-			"name" "FlowMod 2.8.5b"
+			"name" "FlowMod 2.8.5c"
 		}
 		"fm3v3"
 		{
@@ -20,11 +20,11 @@
                 }
 		"fmretro"
 		{
-			"name" "FlowRetro 2.8.5b"
+			"name" "FlowRetro 2.8.5c"
                 }
 		"slackmod"
 		{
-			"name" "SlackMod 1.0.0a"
+			"name" "SlackMod 1.0.1"
                 }
 
 	}

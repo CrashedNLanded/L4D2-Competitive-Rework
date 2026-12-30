@@ -2,9 +2,9 @@
 
 > **Included Matchmode:**
 
-* **Flowmod 2.8.5b (Based heavily from Zonemod 2.9.1b/2.9.2b)**
-* **FlowRetro 2.8.5b**
-* **SlackMod 1.0.0a** (More casual Sided with T2's and 4 pill spawns instead of 2 but no kits; nades; or witches.)
+* **Flowmod 2.8.5c (Based heavily from Zonemod 2.9.1b/2.9.2b)**
+* **FlowRetro 2.8.5c**
+* **SlackMod 1.0.1** (More casual Sided with T2's and 4 pill spawns instead of 2 but no kits; nades; or witches.)
 
 (Framework was originally made by Sirplease and his contributors. If he and any of his contributors have an issue, contact me via my discord "crashlanded101")
 
