@@ -3401,6 +3401,71 @@
  		}
 	}
 
+//=======================================================================
+//=============== Big Wat Night 盛大寺院之夜
+
+	"bwm1_climb_night"
+	{
+		"tank_ban_flow"
+		{
+			"The ramp area"
+			{
+				"min"        "27"
+				"max"        "79"
+			}
+		}
+	}
+	"bwm2_city_night"
+	{
+		"tank_ban_flow"
+		{
+			"Give survivors a bit of distance before triggering"
+			{
+				"min"        "0"
+				"max"        "27"
+			}
+			"Awkward spawn"
+			{
+				"min"        "54"
+				"max"        "84"
+			}
+		}
+	}
+	"bwm3_forest_night"
+	{
+		"tank_ban_flow"
+		{
+			"The riverfall area"
+			{
+				"min"        "58"
+				"max"        "69"
+			}
+		}
+	}
+	"bwm4_rooftops_night"
+	{
+		"tank_ban_flow"
+		{
+			"Ladder area"
+			{
+				"min"		"31"
+				"max"		"40"
+			}
+			"The area all the way until the stairs"
+			{
+				"min"		"47"
+				"max"		"70"
+			}
+		}
+	}
+	"bwm5_bridge_night"
+	{
+		"ItemLimits"
+		{
+			"pain_pills" "5"
+ 		}
+	}
+
 //-------- ↓↓↓ you can add custom info here ↓↓↓
 
 
