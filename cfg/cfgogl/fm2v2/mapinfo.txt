@@ -3297,7 +3297,7 @@
 			"awkward spawn"
 			{
 				"min"        "24"
-				"max"        "44"
+				"max"        "47"
 			}
 		}
 	}
